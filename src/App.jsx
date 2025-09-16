@@ -8,26 +8,31 @@ function App() {
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+    <div className="main-container">
+        <div className="top-row">
+            <div className="top-left"></div>
+            <div className="top-center">
+                <div className="top-center-box"></div>
+                <div className="top-center-box"></div>
+            </div>
+            <div className="top-right"></div>
+        </div>
+        <div className="middle-row">
+            <div className="middle-left"></div>
+            <div className="middle-right">
+                <div className="middle-right-box"></div>
+                <div className="middle-right-box"></div>
+            </div>
+        </div>
+        <div className="bottom-row">
+            <div className="bottom-left"></div>
+            <div className="bottom-center">
+                <div className="bottom-center-box"></div>
+                <div className="bottom-center-box"></div>
+            </div>
+            <div className="bottom-right"></div>
+        </div>
+    </div>
     </>
   )
 }
